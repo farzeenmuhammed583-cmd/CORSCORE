@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B120E"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </linearGradient>
+    <linearGradient id="pancakeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4A84B"/>
+      <stop offset="50%" stop-color="#C49A3F"/>
+      <stop offset="100%" stop-color="#A07E35"/>
+    </linearGradient>
+    <linearGradient id="pancakeSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B8943F"/>
+      <stop offset="100%" stop-color="#8B6B2A"/>
+    </linearGradient>
+    <linearGradient id="sauceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3A241C"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </linearGradient>
+    <linearGradient id="sauceShine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5A3E2E"/>
+      <stop offset="50%" stop-color="#4A3020"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+    <radialGradient id="butterGrad" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#FFF8D6"/>
+      <stop offset="100%" stop-color="#F0D060"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad5)"/>
+  
+  <!-- Warm ambient light -->
+  <circle cx="300" cy="300" r="200" fill="#F58220" opacity="0.05"/>
+  
+  <!-- Plate -->
+  <ellipse cx="300" cy="430" rx="190" ry="55" fill="#FFF8F3" opacity="0.07"/>
+  <ellipse cx="300" cy="425" rx="180" ry="50" fill="#FFF8F3" opacity="0.04"/>
+  
+  <!-- Pancake stack - bottom pancake -->
+  <ellipse cx="300" cy="390" rx="130" ry="28" fill="url(#pancakeGrad)"/>
+  <rect x="170" y="375" width="260" height="18" rx="0" fill="url(#pancakeSide)"/>
+  <ellipse cx="300" cy="375" rx="130" ry="28" fill="url(#pancakeGrad)"/>
+  
+  <!-- Middle pancake -->
+  <ellipse cx="298" cy="355" rx="120" ry="25" fill="url(#pancakeGrad)"/>
+  <rect x="178" y="342" width="240" height="16" rx="0" fill="url(#pancakeSide)"/>
+  <ellipse cx="298" cy="342" rx="120" ry="25" fill="url(#pancakeGrad)"/>
+  
+  <!-- Top pancake -->
+  <ellipse cx="296" cy="322" rx="110" ry="22" fill="url(#pancakeGrad)"/>
+  <rect x="186" y="310" width="220" height="14" rx="0" fill="url(#pancakeSide)"/>
+  <ellipse cx="296" cy="310" rx="110" ry="22" fill="url(#pancakeGrad)"/>
+  
+  <!-- Pancake texture spots -->
+  <circle cx="260" cy="380" r="8" fill="#A07E35" opacity="0.3"/>
+  <circle cx="330" cy="385" r="6" fill="#A07E35" opacity="0.25"/>
+  <circle cx="280" cy="350" r="7" fill="#A07E35" opacity="0.3"/>
+  <circle cx="320" cy="348" r="5" fill="#A07E35" opacity="0.25"/>
+  <circle cx="270" cy="318" r="6" fill="#A07E35" opacity="0.25"/>
+  <circle cx="310" cy="315" r="5" fill="#A07E35" opacity="0.2"/>
+  
+  <!-- Chocolate sauce on top, dripping down -->
+  <ellipse cx="296" cy="300" rx="95" ry="18" fill="url(#sauceGrad)"/>
+  <ellipse cx="296" cy="298" rx="80" ry="12" fill="#4A3020" opacity="0.4"/>
+  
+  <!-- Sauce drips down sides -->
+  <path d="M200 305 Q195 330 192 360 Q190 380 195 385 Q200 380 198 360 Q196 330 205 305Z" fill="url(#sauceGrad)" opacity="0.85"/>
+  <path d="M230 310 Q226 345 224 380 Q222 410 228 415 Q234 410 232 380 Q230 345 236 310Z" fill="url(#sauceGrad)" opacity="0.9"/>
+  <path d="M350 308 Q347 340 345 375 Q343 400 348 405 Q353 400 351 375 Q349 340 355 308Z" fill="url(#sauceGrad)" opacity="0.85"/>
+  <path d="M380 305 Q378 325 376 350 Q374 370 378 375 Q382 370 380 350 Q378 325 384 305Z" fill="url(#sauceGrad)" opacity="0.8"/>
+  <path d="M270 312 Q267 350 265 390 Q263 420 268 425 Q273 420 271 390 Q269 350 275 312Z" fill="url(#sauceGrad)" opacity="0.75"/>
+  <path d="M320 310 Q318 348 316 385 Q314 415 319 418 Q324 415 322 385 Q320 348 325 310Z" fill="url(#sauceGrad)" opacity="0.8"/>
+  
+  <!-- Sauce shine -->
+  <path d="M260 296 Q290 290 320 296" stroke="#5A3E2E" stroke-width="2" fill="none" opacity="0.4"/>
+  
+  <!-- Butter pat on top -->
+  <rect x="275" y="280" width="35" height="14" rx="4" fill="url(#butterGrad)" transform="rotate(-8 292 287)"/>
+  <rect x="278" y="283" width="12" height="4" rx="2" fill="#FFF8D6" opacity="0.5" transform="rotate(-8 284 285)"/>
+  
+  <!-- Butter melting drip -->
+  <path d="M305 292 Q308 300 306 308 Q304 300 307 292Z" fill="#F0D060" opacity="0.5"/>
+  
+  <!-- Steam lines -->
+  <path d="M270 265 Q265 245 272 225" stroke="#FFF8F3" stroke-width="2" fill="none" opacity="0.2" stroke-linecap="round"/>
+  <path d="M300 260 Q305 235 298 210" stroke="#FFF8F3" stroke-width="2.5" fill="none" opacity="0.25" stroke-linecap="round"/>
+  <path d="M330 265 Q335 240 328 220" stroke="#FFF8F3" stroke-width="2" fill="none" opacity="0.2" stroke-linecap="round"/>
+  
+  <!-- Powdered sugar scattered -->
+  <circle cx="220" cy="370" r="1" fill="#FFF8F3" opacity="0.3"/>
+  <circle cx="360" cy="365" r="1.2" fill="#FFF8F3" opacity="0.25"/>
+  <circle cx="250" cy="340" r="1" fill="#FFF8F3" opacity="0.3"/>
+  <circle cx="340" cy="335" r="0.8" fill="#FFF8F3" opacity="0.25"/>
+  <circle cx="190" cy="400" r="1" fill="#FFF8F3" opacity="0.2"/>
+  <circle cx="400" cy="395" r="1.2" fill="#FFF8F3" opacity="0.2"/>
+</svg>

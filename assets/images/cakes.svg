@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad7" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B120E"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </linearGradient>
+    <linearGradient id="cakeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3A241C"/>
+      <stop offset="50%" stop-color="#4A3020"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+    <linearGradient id="frostGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5A3E2E"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+    <linearGradient id="ganacheGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3020"/>
+      <stop offset="50%" stop-color="#3A241C"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </linearGradient>
+    <linearGradient id="layerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C49A3F"/>
+      <stop offset="100%" stop-color="#A07E35"/>
+    </linearGradient>
+    <radialGradient id="sliceShine" cx="30%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#FFF8F3" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#FFF8F3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad7)"/>
+  
+  <!-- Warm glow -->
+  <circle cx="300" cy="300" r="220" fill="#F58220" opacity="0.05"/>
+  
+  <!-- Plate -->
+  <ellipse cx="300" cy="440" rx="200" ry="50" fill="#FFF8F3" opacity="0.07"/>
+  <ellipse cx="300" cy="435" rx="190" ry="45" fill="#FFF8F3" opacity="0.04"/>
+  
+  <!-- Cake slice - side view (triangular prism) -->
+  <!-- Back face -->
+  <path d="M180 190 L180 420 L310 420 L370 190Z" fill="url(#cakeGrad)"/>
+  
+  <!-- Front face (lighter) -->
+  <path d="M180 190 L370 190 L420 420 L180 420Z" fill="#4A3020"/>
+  
+  <!-- Ganache dripping on top -->
+  <path d="M175 185 Q275 175 375 185 L375 190 Q275 180 175 190Z" fill="url(#ganacheGrad)"/>
+  
+  <!-- Ganache drips down the front -->
+  <path d="M200 190 Q198 230 200 250 Q202 240 204 190Z" fill="#3A241C" opacity="0.8"/>
+  <path d="M240 188 Q237 240 240 270 Q243 240 242 188Z" fill="#3A241C" opacity="0.7"/>
+  <path d="M290 186 Q287 225 290 255 Q293 225 292 186Z" fill="#3A241C" opacity="0.75"/>
+  <path d="M340 188 Q338 220 340 240 Q342 220 341 188Z" fill="#3A241C" opacity="0.7"/>
+  <path d="M370 190 Q368 215 370 230 Q372 215 371 190Z" fill="#3A241C" opacity="0.65"/>
+  
+  <!-- Cake layers visible on side -->
+  <!-- Layer 1 -->
+  <rect x="180" y="240" width="240" height="12" fill="url(#layerGrad)" opacity="0.7"/>
+  <!-- Layer 2 -->
+  <rect x="180" y="300" width="240" height="12" fill="url(#layerGrad)" opacity="0.7"/>
+  <!-- Layer 3 -->
+  <rect x="180" y="360" width="240" height="12" fill="url(#layerGrad)" opacity="0.6"/>
+  
+  <!-- Frosting between layers -->
+  <rect x="180" y="225" width="240" height="15" fill="url(#frostGrad)" opacity="0.5"/>
+  <rect x="180" y="285" width="240" height="15" fill="url(#frostGrad)" opacity="0.5"/>
+  <rect x="180" y="345" width="240" height="15" fill="url(#frostGrad)" opacity="0.5"/>
+  
+  <!-- Cake crumb texture -->
+  <circle cx="220" y="260" r="3" fill="#2A1A12" opacity="0.2"/>
+  <circle cx="280" cy="260" r="2.5" fill="#2A1A12" opacity="0.15"/>
+  <circle cx="350" cy="265" r="2" fill="#2A1A12" opacity="0.15"/>
+  <circle cx="250" cy="320" r="2.5" fill="#2A1A12" opacity="0.2"/>
+  <circle cx="320" cy="325" r="3" fill="#2A1A12" opacity="0.15"/>
+  <circle cx="200" cy="380" r="2" fill="#2A1A12" opacity="0.15"/>
+  <circle cx="300" cy="385" r="2.5" fill="#2A1A12" opacity="0.2"/>
+  
+  <!-- Shine on ganache top -->
+  <path d="M200 185 Q250 180 300 185 Q350 190 370 185" stroke="#5A3E2E" stroke-width="2" fill="none" opacity="0.3"/>
+  
+  <!-- Top surface highlight -->
+  <path d="M180 190 L370 190 L370 185 Q275 175 175 185Z" fill="#5A3E2E" opacity="0.2"/>
+  
+  <!-- Slice shine -->
+  <path d="M185 200 L185 420 L230 420 L230 200Z" fill="url(#sliceShine)" opacity="0.3"/>
+  
+  <!-- Chocolate decoration on top -->
+  <circle cx="280" cy="182" r="8" fill="#3A241C"/>
+  <circle cx="280" cy="182" r="8" fill="#FFF8F3" opacity="0.08"/>
+  <circle cx="278" cy="180" r="2" fill="#FFF8F3" opacity="0.15"/>
+  
+  <!-- Small chocolate curls on top -->
+  <path d="M320 183 Q325 178 330 183 Q325 188 320 183Z" fill="#4A3020" opacity="0.6"/>
+  <path d="M340 184 Q343 180 346 184 Q343 188 340 184Z" fill="#4A3020" opacity="0.5"/>
+  
+  <!-- Gold leaf accent -->
+  <path d="M300 178 Q305 172 310 178 Q305 184 300 178Z" fill="#C9A84C" opacity="0.4"/>
+  
+  <!-- Sauce decoration on plate -->
+  <path d="M380 430 Q400 425 420 430 Q440 435 450 430" stroke="#3A241C" stroke-width="2" fill="none" opacity="0.3"/>
+  <circle cx="460" cy="432" r="4" fill="#3A241C" opacity="0.2"/>
+  <circle cx="475" cy="430" r="3" fill="#3A241C" opacity="0.15"/>
+  <circle cx="485" cy="433" r="2" fill="#3A241C" opacity="0.1"/>
+  
+  <!-- Crumbs on plate -->
+  <circle cx="360" cy="430" r="2" fill="#4A3020" opacity="0.3"/>
+  <circle cx="375" cy="428" r="1.5" fill="#4A3020" opacity="0.25"/>
+  <circle cx="390" cy="432" r="1" fill="#4A3020" opacity="0.2"/>
+  
+  <!-- Steam -->
+  <path d="M290 165 Q285 145 292 125" stroke="#FFF8F3" stroke-width="1.5" fill="none" opacity="0.15" stroke-linecap="round"/>
+  <path d="M310 162 Q315 140 308 115" stroke="#FFF8F3" stroke-width="2" fill="none" opacity="0.2" stroke-linecap="round"/>
+</svg>

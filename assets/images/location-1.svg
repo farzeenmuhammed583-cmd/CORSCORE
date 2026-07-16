@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad11" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B120E"/>
+      <stop offset="60%" stop-color="#2A1A12"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A1A12"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+    <linearGradient id="buildGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3020"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+    <linearGradient id="windowGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F58220" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#F58220" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="awningGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3A241C"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F58220" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#F58220" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Sky -->
+  <rect width="600" height="600" fill="url(#skyGrad)"/>
+  
+  <!-- Stars -->
+  <circle cx="100" cy="80" r="1.5" fill="#FFF8F3" opacity="0.3"/>
+  <circle cx="200" cy="50" r="1" fill="#FFF8F3" opacity="0.25"/>
+  <circle cx="350" cy="70" r="1.5" fill="#FFF8F3" opacity="0.2"/>
+  <circle cx="480" cy="60" r="1" fill="#FFF8F3" opacity="0.3"/>
+  <circle cx="550" cy="90" r="1.5" fill="#FFF8F3" opacity="0.2"/>
+  <circle cx="80" cy="120" r="1" fill="#FFF8F3" opacity="0.15"/>
+  
+  <!-- Ground/sidewalk -->
+  <rect x="0" y="420" width="600" height="180" fill="#2A1A12" opacity="0.8"/>
+  <rect x="0" y="420" width="600" height="3" fill="#3A241C" opacity="0.5"/>
+  
+  <!-- Building facade - main -->
+  <rect x="120" y="150" width="360" height="270" fill="url(#buildGrad)" stroke="#4A3020" stroke-width="1"/>
+  
+  <!-- Brick texture lines -->
+  <line x1="120" y1="180" x2="480" y2="180" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <line x1="120" y1="210" x2="480" y2="210" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <line x1="120" y1="240" x2="480" y2="240" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <line x1="120" y1="270" x2="480" y2="270" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <line x1="120" y1="300" x2="480" y2="300" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <line x1="120" y1="330" x2="480" y2="330" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <line x1="120" y1="360" x2="480" y2="360" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <line x1="120" y1="390" x2="480" y2="390" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- Awning -->
+  <path d="M110 280 L490 280 L495 300 Q400 310 300 305 Q200 310 105 300Z" fill="url(#awningGrad)" stroke="#2A1A12" stroke-width="1"/>
+  
+  <!-- Awning scallops -->
+  <path d="M110 300 Q140 310 170 300 Q200 310 230 300 Q260 310 290 300 Q320 310 350 300 Q380 310 410 300 Q440 310 470 300 Q480 305 495 300" stroke="#1B120E" stroke-width="1" fill="none" opacity="0.5"/>
+  
+  <!-- Awning stripes -->
+  <path d="M150 280 L155 302" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <path d="M200 280 L203 305" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <path d="M250 280 L252 307" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <path d="M300 280 L300 305" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <path d="M350 280 L348 307" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <path d="M400 280 L397 305" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  <path d="M450 280 L445 302" stroke="#4A3020" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- Door -->
+  <rect x="255" y="330" width="90" height="90" rx="4" fill="#1B120E" stroke="#4A3020" stroke-width="1"/>
+  <rect x="260" y="335" width="80" height="80" rx="2" fill="#2A1A12"/>
+  
+  <!-- Door glass pane -->
+  <rect x="268" y="340" width="64" height="55" rx="2" fill="url(#windowGlow)" opacity="0.3"/>
+  
+  <!-- Door handle -->
+  <circle cx="335" cy="380" r="4" fill="#C9A84C" opacity="0.5"/>
+  
+  <!-- Windows -->
+  <rect x="155" y="190" width="70" height="75" rx="3" fill="#1B120E"/>
+  <rect x="158" y="193" width="64" height="69" rx="2" fill="url(#windowGlow)" opacity="0.4"/>
+  <!-- Window cross -->
+  <line x1="190" y1="193" x2="190" y2="262" stroke="#4A3020" stroke-width="1.5"/>
+  <line x1="158" y1="228" x2="222" y2="228" stroke="#4A3020" stroke-width="1.5"/>
+  
+  <rect x="375" y="190" width="70" height="75" rx="3" fill="#1B120E"/>
+  <rect x="378" y="193" width="64" height="69" rx="2" fill="url(#windowGlow)" opacity="0.4"/>
+  <line x1="410" y1="193" x2="410" y2="262" stroke="#4A3020" stroke-width="1.5"/>
+  <line x1="378" y1="228" x2="442" y2="228" stroke="#4A3020" stroke-width="1.5"/>
+  
+  <!-- Sign board -->
+  <rect x="200" y="160" width="200" height="30" rx="4" fill="#1B120E" stroke="#C9A84C" stroke-width="0.8"/>
+  <text x="300" y="181" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#F58220" letter-spacing="4">MELTNDIP</text>
+  
+  <!-- Wall-mounted lamps -->
+  <rect x="140" y="290" width="10" height="15" rx="2" fill="#3A241C"/>
+  <circle cx="145" cy="288" r="8" fill="url(#lampGlow)"/>
+  <circle cx="145" cy="288" r="4" fill="#F58220" opacity="0.6"/>
+  
+  <rect x="450" y="290" width="10" height="15" rx="2" fill="#3A241C"/>
+  <circle cx="455" cy="288" r="8" fill="url(#lampGlow)"/>
+  <circle cx="455" cy="288" r="4" fill="#F58220" opacity="0.6"/>
+  
+  <!-- Light spill from door -->
+  <path d="M255 420 L220 470 L380 470 L345 420Z" fill="#F58220" opacity="0.06"/>
+  
+  <!-- Light spill from windows -->
+  <path d="M155 265 L140 310 L230 310 L222 265Z" fill="#F58220" opacity="0.04"/>
+  <path d="M375 265 L370 310 L450 310 L445 265Z" fill="#F58220" opacity="0.04"/>
+  
+  <!-- Potted plant left -->
+  <rect x="180" y="400" width="25" height="22" rx="3" fill="#3A241C"/>
+  <path d="M185 400 Q192 380 200 400" fill="#2E7D32" opacity="0.5"/>
+  <path d="M190 400 Q195 385 202 400" fill="#388E3C" opacity="0.4"/>
+  
+  <!-- Potted plant right -->
+  <rect x="395" y="400" width="25" height="22" rx="3" fill="#3A241C"/>
+  <path d="M400 400 Q407 382 415 400" fill="#2E7D32" opacity="0.5"/>
+  <path d="M405 400 Q410 387 418 400" fill="#388E3C" opacity="0.4"/>
+  
+  <!-- Sidewalk details -->
+  <line x1="0" y1="450" x2="600" y2="450" stroke="#3A241C" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- Cobblestone hints -->
+  <ellipse cx="100" cy="460" rx="20" ry="5" fill="#3A241C" opacity="0.15"/>
+  <ellipse cx="160" cy="470" rx="18" ry="4" fill="#3A241C" opacity="0.12"/>
+  <ellipse cx="440" cy="465" rx="20" ry="5" fill="#3A241C" opacity="0.15"/>
+  <ellipse cx="500" cy="455" rx="18" ry="4" fill="#3A241C" opacity="0.12"/>
+</svg>

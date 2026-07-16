@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad14" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B120E"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </linearGradient>
+    <radialGradient id="spotGlow" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#F58220" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F58220" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plateGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8F3" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFF8F3" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="cakeGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3020"/>
+      <stop offset="50%" stop-color="#3A241C"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </linearGradient>
+    <radialGradient id="lavaGlow" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#6B4C3A"/>
+      <stop offset="100%" stop-color="#4A3020"/>
+    </radialGradient>
+    <linearGradient id="sauceLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3A241C" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#3A241C"/>
+      <stop offset="70%" stop-color="#3A241C"/>
+      <stop offset="100%" stop-color="#3A241C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad14)"/>
+  
+  <!-- Spotlight effect -->
+  <circle cx="300" cy="320" r="250" fill="url(#spotGlow)"/>
+  
+  <!-- Table surface -->
+  <rect x="0" y="430" width="600" height="170" fill="#2A1A12" opacity="0.3"/>
+  
+  <!-- Large plate -->
+  <ellipse cx="300" cy="380" rx="180" ry="55" fill="url(#plateGrad2)" stroke="#FFF8F3" stroke-width="0.5" stroke-opacity="0.08"/>
+  <ellipse cx="300" cy="375" rx="170" ry="50" fill="url(#plateGrad2)"/>
+  
+  <!-- Plate rim detail -->
+  <ellipse cx="300" cy="375" rx="175" ry="52" fill="none" stroke="#FFF8F3" stroke-width="0.5" opacity="0.06"/>
+  
+  <!-- Lava cake - main dome -->
+  <path d="M230 350 Q230 270 300 260 Q370 270 370 350Z" fill="url(#cakeGrad2)" stroke="#2A1A12" stroke-width="1"/>
+  
+  <!-- Cake surface texture -->
+  <path d="M250 310 Q270 305 290 310" stroke="#2A1A12" stroke-width="0.8" fill="none" opacity="0.3"/>
+  <path d="M310 305 Q330 300 350 305" stroke="#2A1A12" stroke-width="0.8" fill="none" opacity="0.25"/>
+  
+  <!-- Cake base ring -->
+  <ellipse cx="300" cy="350" rx="72" ry="15" fill="#3A241C"/>
+  
+  <!-- Lava flowing out the side -->
+  <path d="M310 340 Q320 345 335 360 Q345 375 340 385 Q335 390 325 385 Q315 375 310 360Z" fill="url(#lavaGlow)" opacity="0.8"/>
+  
+  <!-- Lava flow details -->
+  <path d="M315 348 Q322 352 330 362" stroke="#5A3E2E" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M320 355 Q328 365 332 378" stroke="#6B4C3A" stroke-width="0.8" fill="none" opacity="0.3"/>
+  
+  <!-- Glossy top -->
+  <ellipse cx="295" cy="275" rx="25" ry="10" fill="#FFF8F3" opacity="0.06" transform="rotate(-5 295 275)"/>
+  
+  <!-- Cocoa powder dusting on top -->
+  <circle cx="280" cy="278" r="1.5" fill="#8B6B4E" opacity="0.3"/>
+  <circle cx="295" cy="275" r="1" fill="#8B6B4E" opacity="0.25"/>
+  <circle cx="310" cy="278" r="1.5" fill="#8B6B4E" opacity="0.3"/>
+  <circle cx="300" cy="282" r="1" fill="#8B6B4E" opacity="0.2"/>
+  
+  <!-- Gold leaf garnish on top -->
+  <path d="M300 265 Q308 258 312 262 Q308 270 300 265Z" fill="#C9A84C" opacity="0.5"/>
+  <path d="M304 263 Q310 258 313 261" stroke="#C9A84C" stroke-width="0.5" fill="none" opacity="0.3"/>
+  
+  <!-- Sauce decoration - swoosh on plate -->
+  <path d="M150 390 Q200 380 250 392 Q300 404 350 392 Q400 380 450 390" stroke="#3A241C" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>
+  
+  <!-- Sauce dots -->
+  <circle cx="170" cy="395" r="5" fill="#3A241C" opacity="0.5"/>
+  <circle cx="155" cy="398" r="3.5" fill="#3A241C" opacity="0.4"/>
+  <circle cx="143" cy="400" r="2.5" fill="#3A241C" opacity="0.3"/>
+  <circle cx="430" cy="395" r="5" fill="#3A241C" opacity="0.5"/>
+  <circle cx="445" cy="398" r="3.5" fill="#3A241C" opacity="0.4"/>
+  <circle cx="457" cy="400" r="2.5" fill="#3A241C" opacity="0.3"/>
+  
+  <!-- Sauce circle decoration -->
+  <circle cx="300" cy="375" r="85" fill="none" stroke="#3A241C" stroke-width="1" opacity="0.15"/>
+  
+  <!-- Raspberry garnish -->
+  <circle cx="380" cy="355" r="8" fill="#922B21" opacity="0.6"/>
+  <circle cx="380" cy="355" r="8" fill="#C0392B" opacity="0.15"/>
+  <circle cx="377" cy="352" r="2" fill="#FFF8F3" opacity="0.1"/>
+  <circle cx="383" cy="353" r="1.5" fill="#FFF8F3" opacity="0.08"/>
+  <circle cx="380" cy="350" r="1.8" fill="#FFF8F3" opacity="0.08"/>
+  
+  <!-- Second raspberry -->
+  <circle cx="395" cy="362" r="7" fill="#922B21" opacity="0.5"/>
+  <circle cx="395" cy="362" r="7" fill="#C0392B" opacity="0.1"/>
+  <circle cx="393" cy="360" r="1.5" fill="#FFF8F3" opacity="0.08"/>
+  
+  <!-- Mint leaf -->
+  <path d="M390 348 Q398 340 402 345 Q398 353 390 348Z" fill="#2E7D32" opacity="0.5"/>
+  <path d="M392 347 Q397 342 400 345" stroke="#388E3C" stroke-width="0.5" fill="none" opacity="0.3"/>
+  
+  <!-- Micro herbs / small garnish dots -->
+  <circle cx="260" cy="365" r="2" fill="#2E7D32" opacity="0.3"/>
+  <circle cx="265" cy="370" r="1.5" fill="#388E3C" opacity="0.25"/>
+  
+  <!-- Powdered sugar dust -->
+  <circle cx="250" cy="310" r="0.8" fill="#FFF8F3" opacity="0.2"/>
+  <circle cx="340" cy="305" r="0.8" fill="#FFF8F3" opacity="0.18"/>
+  <circle cx="275" cy="295" r="0.6" fill="#FFF8F3" opacity="0.15"/>
+  <circle cx="320" cy="290" r="0.6" fill="#FFF8F3" opacity="0.15"/>
+  <circle cx="200" cy="370" r="0.8" fill="#FFF8F3" opacity="0.12"/>
+  <circle cx="400" cy="365" r="0.8" fill="#FFF8F3" opacity="0.12"/>
+  
+  <!-- Fork on right side of plate -->
+  <rect x="440" y="320" width="3" height="120" rx="1.5" fill="#FFF8F3" opacity="0.08"/>
+  <rect x="436" y="310" width="2" height="20" rx="1" fill="#FFF8F3" opacity="0.06"/>
+  <rect x="441" y="310" width="2" height="20" rx="1" fill="#FFF8F3" opacity="0.06"/>
+  <rect x="446" y="310" width="2" height="20" rx="1" fill="#FFF8F3" opacity="0.06"/>
+  
+  <!-- Knife on left side -->
+  <rect x="152" y="320" width="2.5" height="120" rx="1" fill="#FFF8F3" opacity="0.06"/>
+  <path d="M152 310 L154.5 300 L157 310Z" fill="#FFF8F3" opacity="0.05"/>
+  
+  <!-- Ambient warm accents -->
+  <circle cx="100" cy="150" r="2" fill="#F58220" opacity="0.08"/>
+  <circle cx="500" cy="130" r="2.5" fill="#F58220" opacity="0.06"/>
+  <circle cx="80" cy="450" r="1.5" fill="#F58220" opacity="0.05"/>
+</svg>

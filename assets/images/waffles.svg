@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A1A12"/>
+      <stop offset="100%" stop-color="#1B120E"/>
+    </linearGradient>
+    <linearGradient id="waffleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A84C"/>
+      <stop offset="30%" stop-color="#B8943F"/>
+      <stop offset="70%" stop-color="#A07E35"/>
+      <stop offset="100%" stop-color="#8B6B2A"/>
+    </linearGradient>
+    <linearGradient id="waffleEdge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A07E35"/>
+      <stop offset="100%" stop-color="#7A5C22"/>
+    </linearGradient>
+    <linearGradient id="chocDrizzle" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3A241C"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </linearGradient>
+    <radialGradient id="creamGrad" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F0E6D8"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad4)"/>
+  
+  <!-- Warm glow -->
+  <circle cx="300" cy="320" r="220" fill="#F58220" opacity="0.06"/>
+  
+  <!-- Plate -->
+  <ellipse cx="300" cy="420" rx="200" ry="50" fill="#FFF8F3" opacity="0.08"/>
+  <ellipse cx="300" cy="415" rx="190" ry="45" fill="#FFF8F3" opacity="0.05"/>
+  
+  <!-- Waffle base -->
+  <path d="M140 300 L150 380 Q155 400 300 405 Q445 400 450 380 L460 300 Q460 280 300 275 Q140 280 140 300Z" fill="url(#waffleGrad)" stroke="#7A5C22" stroke-width="1.5"/>
+  
+  <!-- Waffle grid pattern - horizontal lines -->
+  <path d="M155 305 Q300 298 445 305" stroke="#7A5C22" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M152 325 Q300 318 448 325" stroke="#7A5C22" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M150 345 Q300 338 450 345" stroke="#7A5C22" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M152 365 Q300 358 448 365" stroke="#7A5C22" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M155 385 Q300 378 445 385" stroke="#7A5C22" stroke-width="1.5" fill="none" opacity="0.5"/>
+  
+  <!-- Waffle grid pattern - vertical lines -->
+  <path d="M200 280 Q198 340 205 400" stroke="#7A5C22" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M240 277 Q238 340 245 403" stroke="#7A5C22" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M280 275 Q278 340 285 405" stroke="#7A5C22" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M320 275 Q318 340 325 405" stroke="#7A5C22" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M360 277 Q358 340 365 403" stroke="#7A5C22" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M400 280 Q398 340 405 400" stroke="#7A5C22" stroke-width="1.5" fill="none" opacity="0.4"/>
+  
+  <!-- Waffle cell shadows -->
+  <rect x="205" y="285" width="30" height="15" rx="3" fill="#7A5C22" opacity="0.15"/>
+  <rect x="245" y="282" width="30" height="15" rx="3" fill="#7A5C22" opacity="0.12"/>
+  <rect x="285" y="280" width="30" height="15" rx="3" fill="#7A5C22" opacity="0.1"/>
+  <rect x="325" y="282" width="30" height="15" rx="3" fill="#7A5C22" opacity="0.12"/>
+  <rect x="365" y="285" width="30" height="15" rx="3" fill="#7A5C22" opacity="0.15"/>
+  
+  <!-- Whipped cream pile -->
+  <ellipse cx="340" cy="270" rx="55" ry="30" fill="url(#creamGrad)"/>
+  <ellipse cx="335" cy="260" rx="40" ry="25" fill="url(#creamGrad)"/>
+  <ellipse cx="345" cy="250" rx="30" ry="20" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="340" cy="245" rx="20" ry="14" fill="#FFFFFF"/>
+  
+  <!-- Cream swirl detail -->
+  <path d="M325 255 Q340 240 355 255" stroke="#F0E6D8" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M330 248 Q340 238 350 248" stroke="#F0E6D8" stroke-width="0.8" fill="none" opacity="0.4"/>
+  
+  <!-- Cherry on top -->
+  <circle cx="340" cy="230" r="10" fill="#C0392B"/>
+  <circle cx="337" cy="227" r="3" fill="#E74C3C" opacity="0.5"/>
+  <path d="M340 220 Q345 210 350 205" stroke="#2E7D32" stroke-width="1.5" fill="none"/>
+  
+  <!-- Chocolate drizzle over waffle -->
+  <path d="M200 290 Q210 285 230 295 Q250 305 270 295 Q290 285 310 298 Q330 310 350 295 Q370 280 390 295 Q410 310 420 295" stroke="url(#chocDrizzle)" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>
+  
+  <!-- Chocolate drips -->
+  <path d="M230 295 Q228 315 232 325 Q236 315 234 295Z" fill="#3A241C" opacity="0.7"/>
+  <path d="M310 298 Q308 320 312 335 Q316 320 314 298Z" fill="#3A241C" opacity="0.6"/>
+  <path d="M390 295 Q388 318 392 330 Q396 318 394 295Z" fill="#3A241C" opacity="0.7"/>
+  
+  <!-- Second thinner drizzle -->
+  <path d="M180 310 Q200 305 220 315 Q240 325 260 310 Q280 295 300 310 Q320 325 340 312 Q360 300 380 312 Q400 325 420 310 Q440 300 450 310" stroke="#2A1A12" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+  
+  <!-- Powdered sugar dots -->
+  <circle cx="180" cy="310" r="1.5" fill="#FFF8F3" opacity="0.4"/>
+  <circle cx="220" cy="330" r="1" fill="#FFF8F3" opacity="0.3"/>
+  <circle cx="260" cy="350" r="1.5" fill="#FFF8F3" opacity="0.35"/>
+  <circle cx="350" cy="320" r="1" fill="#FFF8F3" opacity="0.3"/>
+  <circle cx="400" cy="340" r="1.5" fill="#FFF8F3" opacity="0.35"/>
+  <circle cx="430" cy="310" r="1" fill="#FFF8F3" opacity="0.3"/>
+  
+  <!-- Steam -->
+  <path d="M290 220 Q285 200 292 180" stroke="#FFF8F3" stroke-width="1.5" fill="none" opacity="0.2" stroke-linecap="round"/>
+  <path d="M320 215 Q325 195 318 170" stroke="#FFF8F3" stroke-width="2" fill="none" opacity="0.25" stroke-linecap="round"/>
+</svg>

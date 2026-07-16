@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad8" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A1A12"/>
+      <stop offset="100%" stop-color="#1B120E"/>
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF8F3" stop-opacity="0.08"/>
+      <stop offset="30%" stop-color="#FFF8F3" stop-opacity="0.15"/>
+      <stop offset="70%" stop-color="#FFF8F3" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFF8F3" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="shakeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6B4C3A"/>
+      <stop offset="50%" stop-color="#5A3E2E"/>
+      <stop offset="100%" stop-color="#4A3020"/>
+    </linearGradient>
+    <linearGradient id="creamGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F5EDE5"/>
+    </linearGradient>
+    <linearGradient id="strawGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C0392B"/>
+      <stop offset="100%" stop-color="#922B21"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad8)"/>
+  
+  <!-- Warm glow -->
+  <circle cx="300" cy="320" r="200" fill="#F58220" opacity="0.05"/>
+  
+  <!-- Table surface hint -->
+  <ellipse cx="300" cy="480" rx="200" ry="25" fill="#2A1A12" opacity="0.4"/>
+  
+  <!-- Glass body - slightly tapered -->
+  <path d="M230 160 L245 460 Q250 475 300 478 Q350 475 355 460 L370 160Z" fill="url(#glassGrad)" stroke="#FFF8F3" stroke-width="1" stroke-opacity="0.15"/>
+  
+  <!-- Milkshake liquid -->
+  <path d="M235 180 L247 455 Q252 468 300 470 Q348 468 353 455 L365 180Z" fill="url(#shakeGrad)"/>
+  
+  <!-- Shake surface -->
+  <ellipse cx="300" cy="180" rx="65" ry="15" fill="#6B4C3A"/>
+  
+  <!-- Chocolate swirl in shake -->
+  <path d="M260 200 Q280 210 300 200 Q320 190 340 200" stroke="#3A241C" stroke-width="3" fill="none" opacity="0.4"/>
+  <path d="M255 230 Q275 240 295 230 Q315 220 335 230" stroke="#3A241C" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M250 260 Q270 270 290 260 Q310 250 330 260" stroke="#3A241C" stroke-width="2" fill="none" opacity="0.25"/>
+  
+  <!-- Glass shine/reflection -->
+  <path d="M240 180 L248 455 L260 455 L252 180Z" fill="#FFF8F3" opacity="0.06"/>
+  <path d="M355 200 L360 350 L365 350 L360 200Z" fill="#FFF8F3" opacity="0.04"/>
+  
+  <!-- Whipped cream pile -->
+  <ellipse cx="300" cy="165" rx="60" ry="25" fill="url(#creamGrad2)"/>
+  <ellipse cx="295" cy="150" rx="45" ry="22" fill="url(#creamGrad2)"/>
+  <ellipse cx="305" cy="138" rx="35" ry="18" fill="#FFFFFF" opacity="0.95"/>
+  <ellipse cx="300" cy="128" rx="22" ry="13" fill="#FFFFFF"/>
+  
+  <!-- Cream swirl details -->
+  <path d="M280 145 Q300 130 320 145" stroke="#F0E6D8" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M288 138 Q300 128 312 138" stroke="#F0E6D8" stroke-width="0.8" fill="none" opacity="0.3"/>
+  
+  <!-- Chocolate drizzle over cream -->
+  <path d="M265 155 Q280 148 295 158 Q310 168 325 155 Q340 142 350 155" stroke="#3A241C" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.7"/>
+  
+  <!-- Drizzle drips on cream -->
+  <path d="M280 158 Q278 168 282 172 Q286 168 284 158Z" fill="#3A241C" opacity="0.5"/>
+  <path d="M320 155 Q318 165 322 170 Q326 165 324 155Z" fill="#3A241C" opacity="0.5"/>
+  
+  <!-- Cherry on top -->
+  <circle cx="300" cy="115" r="10" fill="url(#strawGrad)"/>
+  <circle cx="297" cy="112" r="3" fill="#E74C3C" opacity="0.4"/>
+  <path d="M300 105 Q305 95 310 90" stroke="#2E7D32" stroke-width="1.5" fill="none"/>
+  
+  <!-- Straw -->
+  <rect x="325" y="80" width="8" height="350" rx="4" fill="#F58220" opacity="0.7" transform="rotate(5 329 255)"/>
+  <rect x="326" y="80" width="3" height="350" rx="1.5" fill="#FFF8F3" opacity="0.15" transform="rotate(5 327.5 255)"/>
+  
+  <!-- Straw stripes -->
+  <rect x="324" y="120" width="10" height="4" rx="1" fill="#FFF8F3" opacity="0.2" transform="rotate(5 329 122)"/>
+  <rect x="323" y="140" width="10" height="4" rx="1" fill="#FFF8F3" opacity="0.2" transform="rotate(5 328 142)"/>
+  <rect x="322" y="160" width="10" height="4" rx="1" fill="#FFF8F3" opacity="0.2" transform="rotate(5 327 162)"/>
+  
+  <!-- Glass base -->
+  <ellipse cx="300" cy="478" rx="55" ry="10" fill="#FFF8F3" opacity="0.1"/>
+  
+  <!-- Chocolate pieces on table -->
+  <rect x="180" y="465" width="16" height="12" rx="2" fill="#3A241C" opacity="0.4"/>
+  <rect x="400" y="460" width="14" height="10" rx="2" fill="#3A241C" opacity="0.35"/>
+  
+  <!-- Ambient particles -->
+  <circle cx="150" cy="200" r="2" fill="#F58220" opacity="0.1"/>
+  <circle cx="450" cy="180" r="2.5" fill="#F58220" opacity="0.08"/>
+  <circle cx="200" cy="450" r="1.5" fill="#FFF8F3" opacity="0.05"/>
+</svg>

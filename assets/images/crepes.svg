@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad6" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A1A12"/>
+      <stop offset="100%" stop-color="#1B120E"/>
+    </linearGradient>
+    <linearGradient id="crepeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8C97A"/>
+      <stop offset="30%" stop-color="#D4A84B"/>
+      <stop offset="70%" stop-color="#C49A3F"/>
+      <stop offset="100%" stop-color="#B8943F"/>
+    </linearGradient>
+    <linearGradient id="crepeFold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4A84B"/>
+      <stop offset="100%" stop-color="#A07E35"/>
+    </linearGradient>
+    <linearGradient id="chocFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3020"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+    <radialGradient id="sugarGrad" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad6)"/>
+  
+  <!-- Ambient glow -->
+  <circle cx="300" cy="320" r="200" fill="#F58220" opacity="0.05"/>
+  
+  <!-- Plate -->
+  <ellipse cx="300" cy="420" rx="210" ry="55" fill="#FFF8F3" opacity="0.07"/>
+  <ellipse cx="300" cy="415" rx="200" ry="50" fill="#FFF8F3" opacity="0.04"/>
+  
+  <!-- Crepe - rolled tube shape -->
+  <!-- Main crepe body -->
+  <path d="M130 330 Q130 300 160 290 L440 290 Q470 300 470 330 Q470 360 440 370 L160 370 Q130 360 130 330Z" fill="url(#crepeGrad)" stroke="#A07E35" stroke-width="1"/>
+  
+  <!-- Crepe rolled edge - left side curl -->
+  <path d="M130 330 Q120 310 130 290 Q125 280 140 275 L160 290 L130 330Z" fill="url(#crepeFold)"/>
+  
+  <!-- Crepe rolled edge - right side -->
+  <path d="M470 330 Q480 310 470 290 Q475 280 460 275 L440 290 L470 330Z" fill="url(#crepeFold)"/>
+  
+  <!-- Chocolate filling visible at edges -->
+  <ellipse cx="300" cy="330" rx="165" ry="25" fill="url(#chocFill)" opacity="0.6"/>
+  
+  <!-- Chocolate filling peeking out left -->
+  <path d="M135 325 Q140 315 135 305 Q138 300 145 305 L140 325Z" fill="#3A241C" opacity="0.7"/>
+  
+  <!-- Chocolate filling peeking out right -->
+  <path d="M465 325 Q460 315 465 305 Q462 300 455 305 L460 325Z" fill="#3A241C" opacity="0.7"/>
+  
+  <!-- Crepe surface texture - slight browning spots -->
+  <circle cx="200" cy="315" r="10" fill="#A07E35" opacity="0.15"/>
+  <circle cx="280" cy="320" r="8" fill="#A07E35" opacity="0.12"/>
+  <circle cx="360" cy="310" r="9" fill="#A07E35" opacity="0.15"/>
+  <circle cx="400" cy="325" r="7" fill="#A07E35" opacity="0.12"/>
+  <circle cx="240" cy="330" r="6" fill="#A07E35" opacity="0.1"/>
+  
+  <!-- Crepe fold lines -->
+  <path d="M170 295 Q200 305 230 295" stroke="#A07E35" stroke-width="0.8" fill="none" opacity="0.3"/>
+  <path d="M250 292 Q280 302 310 292" stroke="#A07E35" stroke-width="0.8" fill="none" opacity="0.3"/>
+  <path d="M330 292 Q360 302 390 292" stroke="#A07E35" stroke-width="0.8" fill="none" opacity="0.3"/>
+  
+  <!-- Chocolate drizzle on top -->
+  <path d="M170 298 Q200 290 230 298 Q260 306 290 298 Q320 290 350 298 Q380 306 410 298 Q430 292 440 298" stroke="#3A241C" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.7"/>
+  
+  <!-- Drips from drizzle -->
+  <path d="M230 298 Q228 315 232 325 Q236 315 234 298Z" fill="#3A241C" opacity="0.5"/>
+  <path d="M350 298 Q348 312 352 320 Q356 312 354 298Z" fill="#3A241C" opacity="0.5"/>
+  
+  <!-- Powdered sugar dusting -->
+  <ellipse cx="300" cy="320" rx="150" ry="35" fill="url(#sugarGrad)" opacity="0.15"/>
+  
+  <!-- Individual sugar dots -->
+  <circle cx="180" cy="310" r="1.5" fill="#FFF8F3" opacity="0.4"/>
+  <circle cx="220" cy="325" r="1" fill="#FFF8F3" opacity="0.35"/>
+  <circle cx="260" cy="305" r="1.2" fill="#FFF8F3" opacity="0.4"/>
+  <circle cx="300" cy="330" r="1" fill="#FFF8F3" opacity="0.35"/>
+  <circle cx="340" cy="308" r="1.5" fill="#FFF8F3" opacity="0.4"/>
+  <circle cx="380" cy="322" r="1" fill="#FFF8F3" opacity="0.35"/>
+  <circle cx="420" cy="312" r="1.2" fill="#FFF8F3" opacity="0.4"/>
+  <circle cx="200" cy="335" r="0.8" fill="#FFF8F3" opacity="0.3"/>
+  <circle cx="400" cy="335" r="0.8" fill="#FFF8F3" opacity="0.3"/>
+  <circle cx="320" cy="340" r="1" fill="#FFF8F3" opacity="0.25"/>
+  
+  <!-- Decorative chocolate pieces on plate -->
+  <!-- Small chocolate square -->
+  <rect x="160" y="390" width="18" height="14" rx="2" fill="#3A241C" opacity="0.5"/>
+  <rect x="162" y="392" width="5" height="3" rx="1" fill="#5A3E2E" opacity="0.3"/>
+  
+  <!-- Chocolate curls -->
+  <path d="M420 395 Q430 388 440 395 Q445 400 440 405 Q430 410 420 405 Q415 400 420 395Z" fill="#3A241C" opacity="0.4"/>
+  <path d="M425 398 Q432 393 438 398" stroke="#5A3E2E" stroke-width="1" fill="none" opacity="0.3"/>
+  
+  <!-- Mint leaf garnish -->
+  <path d="M450 380 Q460 370 465 375 Q460 385 450 380Z" fill="#2E7D32" opacity="0.6"/>
+  <path d="M452 379 Q458 374 462 377" stroke="#388E3C" stroke-width="0.5" fill="none" opacity="0.4"/>
+  
+  <!-- Warm accent -->
+  <circle cx="100" cy="200" r="3" fill="#F58220" opacity="0.1"/>
+  <circle cx="500" cy="180" r="2.5" fill="#F58220" opacity="0.08"/>
+</svg>

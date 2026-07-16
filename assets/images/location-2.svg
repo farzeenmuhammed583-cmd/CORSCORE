@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad12" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A1A12"/>
+      <stop offset="100%" stop-color="#1B120E"/>
+    </linearGradient>
+    <linearGradient id="mallFloor" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3A241C"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </linearGradient>
+    <linearGradient id="kioskGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3020"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+    <linearGradient id="counterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5A3E2E"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+    <radialGradient id="spotLight" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#F58220" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#F58220" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3A241C"/>
+      <stop offset="50%" stop-color="#4A3020"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Mall background -->
+  <rect width="600" height="600" fill="url(#bgGrad12)"/>
+  
+  <!-- Mall ceiling hint -->
+  <rect x="0" y="0" width="600" height="120" fill="#2A1A12" opacity="0.5"/>
+  
+  <!-- Ceiling lights -->
+  <rect x="80" y="115" width="40" height="5" rx="2" fill="#FFF8F3" opacity="0.1"/>
+  <rect x="280" y="115" width="40" height="5" rx="2" fill="#FFF8F3" opacity="0.1"/>
+  <rect x="480" y="115" width="40" height="5" rx="2" fill="#FFF8F3" opacity="0.1"/>
+  
+  <!-- Light beams from ceiling -->
+  <path d="M100 120 L60 400 L140 400Z" fill="#FFF8F3" opacity="0.015"/>
+  <path d="M300 120 L260 400 L340 400Z" fill="#FFF8F3" opacity="0.015"/>
+  <path d="M500 120 L460 400 L540 400Z" fill="#FFF8F3" opacity="0.015"/>
+  
+  <!-- Mall floor -->
+  <rect x="0" y="400" width="600" height="200" fill="url(#mallFloor)"/>
+  
+  <!-- Floor tiles -->
+  <line x1="0" y1="400" x2="600" y2="400" stroke="#4A3020" stroke-width="1" opacity="0.3"/>
+  <line x1="0" y1="450" x2="600" y2="450" stroke="#4A3020" stroke-width="0.5" opacity="0.2"/>
+  <line x1="0" y1="500" x2="600" y2="500" stroke="#4A3020" stroke-width="0.5" opacity="0.15"/>
+  <line x1="100" y1="400" x2="80" y2="600" stroke="#4A3020" stroke-width="0.5" opacity="0.15"/>
+  <line x1="200" y1="400" x2="180" y2="600" stroke="#4A3020" stroke-width="0.5" opacity="0.15"/>
+  <line x1="300" y1="400" x2="280" y2="600" stroke="#4A3020" stroke-width="0.5" opacity="0.15"/>
+  <line x1="400" y1="400" x2="380" y2="600" stroke="#4A3020" stroke-width="0.5" opacity="0.15"/>
+  <line x1="500" y1="400" x2="480" y2="600" stroke="#4A3020" stroke-width="0.5" opacity="0.15"/>
+  
+  <!-- Floor reflection -->
+  <rect x="0" y="400" width="600" height="200" fill="#FFF8F3" opacity="0.02"/>
+  
+  <!-- Kiosk structure - back wall -->
+  <rect x="140" y="160" width="320" height="240" fill="url(#kioskGrad)" stroke="#4A3020" stroke-width="1"/>
+  
+  <!-- Kiosk upper signage area -->
+  <rect x="140" y="160" width="320" height="50" fill="url(#signGrad)"/>
+  
+  <!-- MELTNDIP sign -->
+  <text x="300" y="193" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#F58220" letter-spacing="6">MELTNDIP</text>
+  
+  <!-- Sign border -->
+  <rect x="142" y="162" width="316" height="46" rx="2" fill="none" stroke="#C9A84C" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- Display shelves on back wall -->
+  <rect x="160" y="230" width="120" height="8" fill="#5A3E2E" opacity="0.5"/>
+  <rect x="160" y="280" width="120" height="8" fill="#5A3E2E" opacity="0.5"/>
+  <rect x="320" y="230" width="120" height="8" fill="#5A3E2E" opacity="0.5"/>
+  <rect x="320" y="280" width="120" height="8" fill="#5A3E2E" opacity="0.5"/>
+  
+  <!-- Products on shelves -->
+  <rect x="170" y="218" width="20" height="12" rx="2" fill="#3A241C" opacity="0.6"/>
+  <rect x="200" y="220" width="15" height="10" rx="2" fill="#4A3020" opacity="0.5"/>
+  <rect x="225" y="218" width="18" height="12" rx="2" fill="#3A241C" opacity="0.5"/>
+  <rect x="250" y="220" width="14" height="10" rx="2" fill="#4A3020" opacity="0.4"/>
+  
+  <rect x="170" y="268" width="25" height="12" rx="2" fill="#3A241C" opacity="0.5"/>
+  <rect x="205" y="270" width="18" height="10" rx="2" fill="#4A3020" opacity="0.4"/>
+  <rect x="235" y="268" width="22" height="12" rx="2" fill="#3A241C" opacity="0.5"/>
+  
+  <rect x="330" y="218" width="20" height="12" rx="2" fill="#3A241C" opacity="0.5"/>
+  <rect x="360" y="220" width="16" height="10" rx="2" fill="#4A3020" opacity="0.4"/>
+  <rect x="390" y="218" width="22" height="12" rx="2" fill="#3A241C" opacity="0.5"/>
+  
+  <rect x="330" y="268" width="18" height="12" rx="2" fill="#3A241C" opacity="0.4"/>
+  <rect x="360" y="270" width="20" height="10" rx="2" fill="#4A3020" opacity="0.5"/>
+  <rect x="395" y="268" width="16" height="12" rx="2" fill="#3A241C" opacity="0.4"/>
+  
+  <!-- Counter -->
+  <rect x="130" y="340" width="340" height="60" rx="4" fill="url(#counterGrad)" stroke="#4A3020" stroke-width="1"/>
+  
+  <!-- Counter top -->
+  <rect x="125" y="335" width="350" height="10" rx="3" fill="#5A3E2E"/>
+  
+  <!-- POS/register -->
+  <rect x="280" y="305" width="40" height="35" rx="3" fill="#1B120E" opacity="0.6"/>
+  <rect x="283" y="308" width="34" height="22" rx="2" fill="#F58220" opacity="0.15"/>
+  
+  <!-- Display case on counter -->
+  <rect x="155" y="310" width="100" height="30" rx="3" fill="#1B120E" opacity="0.4"/>
+  <rect x="158" y="312" width="94" height="26" rx="2" fill="#FFF8F3" opacity="0.05"/>
+  
+  <!-- Products in display -->
+  <circle cx="180" cy="325" r="5" fill="#3A241C" opacity="0.4"/>
+  <circle cx="200" cy="323" r="4" fill="#4A3020" opacity="0.35"/>
+  <circle cx="220" cy="325" r="5" fill="#3A241C" opacity="0.4"/>
+  <circle cx="240" cy="324" r="4" fill="#4A3020" opacity="0.35"/>
+  
+  <!-- Spotlights on kiosk -->
+  <circle cx="300" cy="155" r="60" fill="url(#spotLight)"/>
+  
+  <!-- Ceiling spot fixtures -->
+  <rect x="230" y="118" width="8" height="12" rx="2" fill="#4A3020"/>
+  <rect x="296" y="118" width="8" height="12" rx="2" fill="#4A3020"/>
+  <rect x="362" y="118" width="8" height="12" rx="2" fill="#4A3020"/>
+  
+  <!-- People silhouettes (simple) -->
+  <circle cx="80" cy="365" r="10" fill="#2A1A12" opacity="0.4"/>
+  <rect x="72" y="375" width="16" height="30" rx="4" fill="#2A1A12" opacity="0.4"/>
+  
+  <circle cx="520" cy="370" r="10" fill="#2A1A12" opacity="0.35"/>
+  <rect x="512" y="380" width="16" height="28" rx="4" fill="#2A1A12" opacity="0.35"/>
+  
+  <!-- Floor reflection of kiosk -->
+  <rect x="140" y="400" width="320" height="30" fill="#FFF8F3" opacity="0.015"/>
+</svg>

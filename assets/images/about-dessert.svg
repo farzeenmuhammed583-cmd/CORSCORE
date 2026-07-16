@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3A241C"/>
+      <stop offset="100%" stop-color="#1B120E"/>
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F58220" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#F58220" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="potGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3A241C"/>
+      <stop offset="40%" stop-color="#2A1A12"/>
+      <stop offset="100%" stop-color="#1B120E"/>
+    </linearGradient>
+    <linearGradient id="chocLiquid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A2E20"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+    <linearGradient id="strawberryGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C0392B"/>
+      <stop offset="100%" stop-color="#922B21"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad2)"/>
+  <ellipse cx="300" cy="350" rx="280" ry="250" fill="url(#warmGlow)"/>
+  
+  <!-- Table surface -->
+  <ellipse cx="300" cy="460" rx="260" ry="40" fill="#2A1A12" opacity="0.8"/>
+  <ellipse cx="300" cy="455" rx="240" ry="35" fill="#3A241C" opacity="0.5"/>
+  
+  <!-- Fondue pot - base/flame holder -->
+  <ellipse cx="300" cy="430" rx="80" ry="15" fill="#1B120E"/>
+  <rect x="220" y="400" width="160" height="35" rx="5" fill="#2A1A12" stroke="#1B120E" stroke-width="1.5"/>
+  
+  <!-- Small flames under pot -->
+  <path d="M270 405 Q268 395 272 388 Q276 395 274 405Z" fill="#F58220" opacity="0.8"/>
+  <path d="M290 403 Q287 390 291 382 Q295 390 293 403Z" fill="#F58220" opacity="0.9"/>
+  <path d="M310 405 Q308 393 312 386 Q316 393 314 405Z" fill="#F58220" opacity="0.7"/>
+  <path d="M330 404 Q327 394 331 387 Q335 394 333 404Z" fill="#F58220" opacity="0.8"/>
+  
+  <!-- Fondue pot - body -->
+  <path d="M220 290 Q215 290 215 310 L220 400 L380 400 L385 310 Q385 290 380 290Z" fill="url(#potGrad)" stroke="#1B120E" stroke-width="2"/>
+  
+  <!-- Pot rim -->
+  <ellipse cx="300" cy="290" rx="82" ry="18" fill="#3A241C" stroke="#1B120E" stroke-width="2"/>
+  <ellipse cx="300" cy="288" rx="75" ry="14" fill="#4A2E20"/>
+  
+  <!-- Handles -->
+  <path d="M215 320 Q190 320 188 340 Q186 360 210 360" stroke="#3A241C" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M385 320 Q410 320 412 340 Q414 360 390 360" stroke="#3A241C" stroke-width="6" fill="none" stroke-linecap="round"/>
+  
+  <!-- Chocolate liquid inside -->
+  <ellipse cx="300" cy="290" rx="70" ry="12" fill="url(#chocLiquid)"/>
+  
+  <!-- Chocolate swirl on surface -->
+  <path d="M270 288 Q290 285 310 290 Q330 295 340 288" stroke="#5A3E2E" stroke-width="1.5" fill="none" opacity="0.6"/>
+  
+  <!-- Steam from fondue -->
+  <path d="M280 270 Q275 250 282 230 Q288 210 280 190" stroke="#FFF8F3" stroke-width="2" fill="none" opacity="0.25" stroke-linecap="round"/>
+  <path d="M310 268 Q315 245 308 225 Q302 205 310 180" stroke="#FFF8F3" stroke-width="2.5" fill="none" opacity="0.3" stroke-linecap="round"/>
+  
+  <!-- Dipping skewer 1 - strawberry -->
+  <line x1="160" y1="150" x2="280" y2="285" stroke="#8B6914" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="155" cy="145" r="12" fill="url(#strawberryGrad)"/>
+  <path d="M148 138 L155 128 L162 138" fill="#2E7D32"/>
+  <circle cx="152" cy="143" r="1" fill="#FFF8F3" opacity="0.3"/>
+  <circle cx="158" cy="140" r="1" fill="#FFF8F3" opacity="0.3"/>
+  <!-- Dripping chocolate on strawberry -->
+  <path d="M150 155 Q148 165 152 168 Q156 165 154 155Z" fill="#3A241C" opacity="0.7"/>
+  
+  <!-- Dipping skewer 2 - marshmallow -->
+  <line x1="440" y1="140" x2="320" y2="285" stroke="#8B6914" stroke-width="3" stroke-linecap="round"/>
+  <rect x="425" y="125" width="30" height="28" rx="8" fill="#FFF8F3" stroke="#E8DDD5" stroke-width="1"/>
+  <ellipse cx="440" cy="128" rx="12" ry="3" fill="#FFF8F3" opacity="0.6"/>
+  
+  <!-- Dipping skewer 3 - strawberry on left -->
+  <line x1="100" y1="200" x2="260" y2="288" stroke="#8B6914" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="95" cy="195" r="10" fill="url(#strawberryGrad)"/>
+  <path d="M90 188 L95 180 L100 188" fill="#2E7D32"/>
+  
+  <!-- Scattered items on table -->
+  <!-- Strawberry on table -->
+  <circle cx="420" cy="440" r="14" fill="url(#strawberryGrad)" opacity="0.8"/>
+  <path d="M414 430 L420 422 L426 430" fill="#2E7D32" opacity="0.8"/>
+  
+  <!-- Marshmallow on table -->
+  <rect x="170" y="430" width="22" height="20" rx="6" fill="#FFF8F3" opacity="0.7"/>
+  
+  <!-- Piece of chocolate on table -->
+  <rect x="460" y="445" width="18" height="12" rx="2" fill="#3A241C" opacity="0.6"/>
+  
+  <!-- Warm ambient circles -->
+  <circle cx="150" cy="200" r="60" fill="#F58220" opacity="0.04"/>
+  <circle cx="450" cy="180" r="50" fill="#F58220" opacity="0.03"/>
+</svg>

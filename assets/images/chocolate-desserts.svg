@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B120E"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </linearGradient>
+    <radialGradient id="truffleGrad" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#5A3E2E"/>
+      <stop offset="60%" stop-color="#3A241C"/>
+      <stop offset="100%" stop-color="#1B120E"/>
+    </radialGradient>
+    <radialGradient id="truffleGrad2" cx="45%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#6B4C3A"/>
+      <stop offset="50%" stop-color="#4A3020"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </radialGradient>
+    <radialGradient id="truffleGrad3" cx="35%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#4E3628"/>
+      <stop offset="60%" stop-color="#352218"/>
+      <stop offset="100%" stop-color="#1B120E"/>
+    </radialGradient>
+    <radialGradient id="shine" cx="30%" cy="25%" r="40%">
+      <stop offset="0%" stop-color="#FFF8F3" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFF8F3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plateGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8F3" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#FFF8F3" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad3)"/>
+  
+  <!-- Subtle radial light -->
+  <circle cx="300" cy="300" r="250" fill="#F58220" opacity="0.05"/>
+  
+  <!-- Cocoa powder dust particles -->
+  <circle cx="140" cy="280" r="1.5" fill="#6B4C3A" opacity="0.4"/>
+  <circle cx="180" cy="350" r="1" fill="#5A3E2E" opacity="0.3"/>
+  <circle cx="420" cy="260" r="1.5" fill="#6B4C3A" opacity="0.35"/>
+  <circle cx="460" cy="330" r="1" fill="#5A3E2E" opacity="0.3"/>
+  <circle cx="200" cy="200" r="1" fill="#8B6B4E" opacity="0.25"/>
+  <circle cx="380" cy="380" r="1.5" fill="#6B4C3A" opacity="0.3"/>
+  <circle cx="350" cy="180" r="1" fill="#5A3E2E" opacity="0.2"/>
+  <circle cx="250" cy="400" r="1.2" fill="#8B6B4E" opacity="0.25"/>
+  <circle cx="150" cy="370" r="0.8" fill="#6B4C3A" opacity="0.3"/>
+  <circle cx="450" cy="200" r="1" fill="#5A3E2E" opacity="0.2"/>
+  
+  <!-- Paper cup/wrapper for truffle 1 -->
+  <path d="M200 370 L195 420 Q195 430 210 432 L260 432 Q275 430 275 420 L270 370Z" fill="#3A241C" opacity="0.6"/>
+  <path d="M200 370 Q235 365 270 370" stroke="#4A3020" stroke-width="1" fill="none"/>
+  
+  <!-- Truffle 1 - main -->
+  <circle cx="235" cy="340" r="55" fill="url(#truffleGrad)"/>
+  <circle cx="235" cy="340" r="55" fill="url(#shine)"/>
+  
+  <!-- Truffle texture bumps -->
+  <circle cx="210" cy="320" r="6" fill="#4A3020" opacity="0.3"/>
+  <circle cx="250" cy="325" r="5" fill="#4A3020" opacity="0.25"/>
+  <circle cx="225" cy="355" r="5.5" fill="#4A3020" opacity="0.3"/>
+  <circle cx="260" cy="345" r="4" fill="#4A3020" opacity="0.2"/>
+  <circle cx="215" cy="360" r="4.5" fill="#4A3020" opacity="0.25"/>
+  
+  <!-- Glossy highlight on truffle 1 -->
+  <ellipse cx="220" cy="318" rx="18" ry="10" fill="#FFF8F3" opacity="0.1" transform="rotate(-20 220 318)"/>
+  
+  <!-- Truffle 2 - bonbon with gold detail -->
+  <circle cx="380" cy="330" r="48" fill="url(#truffleGrad2)"/>
+  <circle cx="380" cy="330" r="48" fill="url(#shine)"/>
+  
+  <!-- Gold stripe on truffle 2 -->
+  <path d="M350 310 Q380 300 410 310" stroke="#C9A84C" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M348 320 Q380 310 412 320" stroke="#C9A84C" stroke-width="1.5" fill="none" opacity="0.4"/>
+  
+  <!-- Truffle texture -->
+  <circle cx="365" cy="320" r="4" fill="#5A3E2E" opacity="0.3"/>
+  <circle cx="395" cy="325" r="3.5" fill="#5A3E2E" opacity="0.25"/>
+  <circle cx="375" cy="345" r="4" fill="#5A3E2E" opacity="0.2"/>
+  
+  <!-- Glossy highlight on truffle 2 -->
+  <ellipse cx="368" cy="312" rx="14" ry="8" fill="#FFF8F3" opacity="0.12" transform="rotate(-15 368 312)"/>
+  
+  <!-- Truffle 3 - smaller, in front -->
+  <circle cx="305" cy="390" r="38" fill="url(#truffleGrad3)"/>
+  <circle cx="305" cy="390" r="38" fill="url(#shine)"/>
+  
+  <!-- Cocoa dust on top of truffle 3 -->
+  <circle cx="295" cy="378" r="2" fill="#8B6B4E" opacity="0.4"/>
+  <circle cx="305" cy="375" r="1.5" fill="#8B6B4E" opacity="0.35"/>
+  <circle cx="315" cy="378" r="2" fill="#8B6B4E" opacity="0.3"/>
+  <circle cx="300" cy="382" r="1.8" fill="#8B6B4E" opacity="0.3"/>
+  <circle cx="310" cy="383" r="1.5" fill="#8B6B4E" opacity="0.25"/>
+  
+  <!-- Glossy highlight on truffle 3 -->
+  <ellipse cx="293" cy="377" rx="12" ry="7" fill="#FFF8F3" opacity="0.1" transform="rotate(-10 293 377)"/>
+  
+  <!-- Cocoa powder dusting scattered around -->
+  <ellipse cx="300" cy="430" rx="120" ry="15" fill="#5A3E2E" opacity="0.08"/>
+  
+  <!-- More dust particles -->
+  <circle cx="170" cy="410" r="0.8" fill="#8B6B4E" opacity="0.3"/>
+  <circle cx="430" cy="400" r="0.8" fill="#8B6B4E" opacity="0.25"/>
+  <circle cx="300" cy="440" r="1" fill="#6B4C3A" opacity="0.2"/>
+  
+  <!-- Subtle plate/surface line -->
+  <line x1="120" y1="440" x2="480" y2="440" stroke="#FFF8F3" stroke-width="0.5" opacity="0.1"/>
+  
+  <!-- Decorative orange accent dots -->
+  <circle cx="150" cy="180" r="3" fill="#F58220" opacity="0.15"/>
+  <circle cx="450" cy="160" r="4" fill="#F58220" opacity="0.1"/>
+  <circle cx="100" cy="420" r="2.5" fill="#F58220" opacity="0.12"/>
+</svg>

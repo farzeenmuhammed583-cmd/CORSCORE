@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad10" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A1A12"/>
+      <stop offset="100%" stop-color="#1B120E"/>
+    </linearGradient>
+    <linearGradient id="chocScoop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5A3E2E"/>
+      <stop offset="50%" stop-color="#4A3020"/>
+      <stop offset="100%" stop-color="#3A241C"/>
+    </linearGradient>
+    <linearGradient id="vanillaScoop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8F3"/>
+      <stop offset="50%" stop-color="#F5EDE5"/>
+      <stop offset="100%" stop-color="#E8DDD5"/>
+    </linearGradient>
+    <radialGradient id="scoopShine" cx="30%" cy="25%" r="50%">
+      <stop offset="0%" stop-color="#FFF8F3" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FFF8F3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4A84B"/>
+      <stop offset="50%" stop-color="#C49A3F"/>
+      <stop offset="100%" stop-color="#A07E35"/>
+    </linearGradient>
+    <linearGradient id="sauceGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3A241C"/>
+      <stop offset="100%" stop-color="#2A1A12"/>
+    </linearGradient>
+    <linearGradient id="bowlGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8F3" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFF8F3" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad10)"/>
+  
+  <!-- Warm glow -->
+  <circle cx="300" cy="300" r="220" fill="#F58220" opacity="0.05"/>
+  
+  <!-- Bowl -->
+  <path d="M140 360 Q140 420 300 430 Q460 420 460 360Z" fill="url(#bowlGrad)" stroke="#FFF8F3" stroke-width="0.8" stroke-opacity="0.1"/>
+  <ellipse cx="300" cy="360" rx="160" ry="35" fill="url(#bowlGrad)" stroke="#FFF8F3" stroke-width="0.8" stroke-opacity="0.1"/>
+  
+  <!-- Bowl rim highlight -->
+  <path d="M150 360 Q225 345 300 348 Q375 345 450 360" stroke="#FFF8F3" stroke-width="1" fill="none" opacity="0.08"/>
+  
+  <!-- Chocolate scoop (left) -->
+  <circle cx="245" cy="310" r="65" fill="url(#chocScoop)"/>
+  <circle cx="245" cy="310" r="65" fill="url(#scoopShine)"/>
+  
+  <!-- Chocolate scoop texture -->
+  <circle cx="220" cy="290" r="8" fill="#3A241C" opacity="0.25"/>
+  <circle cx="260" cy="300" r="6" fill="#3A241C" opacity="0.2"/>
+  <circle cx="235" cy="330" r="7" fill="#3A241C" opacity="0.2"/>
+  <circle cx="270" cy="320" r="5" fill="#3A241C" opacity="0.18"/>
+  <circle cx="215" cy="320" r="5.5" fill="#3A241C" opacity="0.2"/>
+  
+  <!-- Chocolate scoop highlight -->
+  <ellipse cx="225" cy="285" rx="20" ry="12" fill="#FFF8F3" opacity="0.08" transform="rotate(-20 225 285)"/>
+  
+  <!-- Vanilla scoop (right) -->
+  <circle cx="345" cy="295" r="60" fill="url(#vanillaScoop)"/>
+  <circle cx="345" cy="295" r="60" fill="url(#scoopShine)"/>
+  
+  <!-- Vanilla bean specks -->
+  <circle cx="330" cy="280" r="1" fill="#3A241C" opacity="0.2"/>
+  <circle cx="355" cy="290" r="0.8" fill="#3A241C" opacity="0.15"/>
+  <circle cx="340" cy="310" r="1" fill="#3A241C" opacity="0.18"/>
+  <circle cx="360" cy="305" r="0.8" fill="#3A241C" opacity="0.15"/>
+  <circle cx="325" cy="300" r="0.9" fill="#3A241C" opacity="0.15"/>
+  
+  <!-- Vanilla scoop highlight -->
+  <ellipse cx="330" cy="275" rx="18" ry="10" fill="#FFFFFF" opacity="0.2" transform="rotate(-15 330 275)"/>
+  
+  <!-- Small chocolate scoop on top -->
+  <circle cx="300" cy="240" r="35" fill="url(#chocScoop)"/>
+  <circle cx="300" cy="240" r="35" fill="url(#scoopShine)"/>
+  <ellipse cx="290" cy="228" rx="10" ry="6" fill="#FFF8F3" opacity="0.1" transform="rotate(-15 290 228)"/>
+  
+  <!-- Chocolate sauce drizzled over scoops -->
+  <path d="M220 280 Q240 270 260 280 Q280 290 300 278 Q320 266 340 278 Q360 290 380 278" stroke="url(#sauceGrad2)" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>
+  
+  <!-- Sauce drips -->
+  <path d="M240 280 Q238 300 242 315 Q246 300 244 280Z" fill="#3A241C" opacity="0.6"/>
+  <path d="M310 278 Q308 298 312 312 Q316 298 314 278Z" fill="#3A241C" opacity="0.55"/>
+  <path d="M360 278 Q358 295 362 308 Q366 295 364 278Z" fill="#3A241C" opacity="0.5"/>
+  
+  <!-- Sauce pool at bottom of bowl -->
+  <ellipse cx="300" cy="370" rx="100" ry="12" fill="#3A241C" opacity="0.25"/>
+  
+  <!-- Cocoa powder dusting -->
+  <circle cx="210" cy="340" r="1" fill="#6B4C3A" opacity="0.3"/>
+  <circle cx="250" cy="345" r="1.2" fill="#6B4C3A" opacity="0.25"/>
+  <circle cx="350" cy="335" r="1" fill="#6B4C3A" opacity="0.3"/>
+  <circle cx="390" cy="340" r="0.8" fill="#6B4C3A" opacity="0.25"/>
+  
+  <!-- Whipped cream dollop -->
+  <ellipse cx="300" cy="220" rx="18" ry="10" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="300" cy="215" rx="12" ry="7" fill="#FFFFFF" opacity="0.8"/>
+  
+  <!-- Mint garnish -->
+  <path d="M340 230 Q350 222 355 226 Q350 236 340 230Z" fill="#2E7D32" opacity="0.5"/>
+  
+  <!-- Wafer/cookie stick -->
+  <rect x="370" y="200" width="6" height="100" rx="3" fill="#C49A3F" opacity="0.5" transform="rotate(15 373 250)"/>
+  <rect x="371" y="200" width="2" height="100" rx="1" fill="#FFF8F3" opacity="0.1" transform="rotate(15 372 250)"/>
+  
+  <!-- Ambient -->
+  <circle cx="120" cy="180" r="2" fill="#F58220" opacity="0.08"/>
+  <circle cx="480" cy="160" r="2.5" fill="#F58220" opacity="0.06"/>
+</svg>
